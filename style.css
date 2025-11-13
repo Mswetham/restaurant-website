@@ -1,0 +1,136 @@
+:root{
+    --yellow:#FFC54D;
+    --green:#53BF9D;
+    --red:crimson;
+    --white:whitesmoke;
+}
+
+
+
+
+body,h2{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.landing{
+    background-image: url('spicy.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color:var(--white)
+}
+
+header a{
+    text-decoration: none;
+    color:var(--yellow);
+}
+
+
+header{
+    display: flex;
+    padding: 20px;
+
+}
+#logo{
+    flex: 3;
+    font-size: 20px;
+}
+nav{
+    flex:2;
+    display: flex;
+}
+nav a{
+    flex:1;
+}
+nav a:hover{
+    color:var(--green)
+}
+
+.maintext{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tagline1{
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--red);
+}
+.tagline2{
+    color: var(--green);
+    font-size:20px;
+}
+.maintext div{
+    padding: 20px;
+}
+ .maintext button{
+    width:20vw;
+    border-radius: 10px;
+    background-color: var(--green);
+    color:var(--white);
+    padding:10px;
+    margin-top: 20px;
+    margin-left: 20px;
+    }
+
+.starters{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr));  
+    background: linear-gradient(to right,rgb(184, 179, 179) 30%,rgb(103, 102, 102));
+}
+#menuheading,#locheading{
+    background: linear-gradient(to right,rgb(184, 179, 179) 30%,rgb(103, 102, 102));
+    font-size: 20px;
+    color: var(--red);
+    display: flex;
+    justify-content: center;
+}
+.menu th{
+    color:darkgreen;
+    font-size: 1.8em;
+
+}
+table{
+    width: 100%;
+    padding: 1em;
+}
+.menu tr{
+    display: flex;
+    justify-content: center;
+    margin-top: .8em;
+}
+.menu td:nth-child(1){
+    flex: 1;
+    justify-self:left;
+
+}
+.menu td:nth-child(2){
+    justify-self:right;
+
+}
+.locations{
+    background: linear-gradient(to right,rgb(184, 179, 179) 30%,rgb(103, 102, 102));
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 20px;
+}
+
+.locations h2{
+    color:darkgreen;
+    margin-bottom: .8em;
+}
+
+
+.locations div{
+    flex: 1;
+    padding: 1em;
+    min-width:220px;
+}
+
+
+
+
+
+
+
